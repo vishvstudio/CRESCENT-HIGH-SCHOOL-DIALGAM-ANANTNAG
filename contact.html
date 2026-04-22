@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Crescent High School Dialgam Anantnag</title>
+    <meta name="description" content="Get in touch with Crescent High School Dialgam Anantnag. Address, phone, and inquiry form for prospective students and parents.">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Crescent High School Logo">
+                <span class="logo-text">CRESCENT HIGH SCHOOL</span>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="notices.html">Notices</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-toggle" id="mobile-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+    <main>
+        <div class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+            </div>
+        </div>
+        <section class="contact-main">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div style="margin-bottom:3rem;">
+                            <span class="section-tag">Reach Out</span>
+                            <h2>School Office & Campus</h2>
+                            <p>We are here to assist you with any questions about our curriculum, admissions, or school life.</p>
+                        </div>
+                        <div style="display:flex;gap:1.5rem;margin-bottom:2.5rem;">
+                            <div style="min-width:50px;height:50px;background:var(--bg-gray);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--primary-blue);"><i class="fas fa-location-dot"></i></div>
+                            <div>
+                                <h4 style="margin-bottom:0.25rem;">Address</h4>
+                                <p style="color:var(--text-muted);">Near GMC, Dialgam, ANANTNAG,<br>Jammu & Kashmir, India - 192210</p>
+                            </div>
+                        </div>
+                        <div style="display:flex;gap:1.5rem;margin-bottom:2.5rem;">
+                            <div style="min-width:50px;height:50px;background:var(--bg-gray);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--primary-blue);"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4 style="margin-bottom:0.25rem;">Phone Numbers</h4>
+                                <p style="color:var(--text-muted);">+91 9906598741</p>
+                            </div>
+                        </div>
+                        <div style="display:flex;gap:1.5rem;margin-bottom:2.5rem;">
+                            <div style="min-width:50px;height:50px;background:var(--bg-gray);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--primary-blue);"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4 style="margin-bottom:0.25rem;">Email</h4>
+                                <p style="color:var(--text-muted);">info@crescenthighschool.in</p>
+                            </div>
+                        </div>
+                        <div style="display:flex;gap:1.5rem;">
+                            <div style="min-width:50px;height:50px;background:var(--bg-gray);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--primary-blue);"><i class="fas fa-clock"></i></div>
+                            <div>
+                                <h4 style="margin-bottom:0.25rem;">Office Hours</h4>
+                                <p style="color:var(--text-muted);">Mon - Sat: 9:00 AM - 4:00 PM<br>Sun: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-card">
+                        <h3 style="margin-bottom:2rem;color:var(--primary-blue);">Send an Inquiry</h3>
+                        <form id="contact-form">
+                            <div class="input-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="E.g. Mohammad Iqbal" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="E.g. +91 9XXXXXXXXX" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="inquiry_type">Inquiry Type</label>
+                                <select id="inquiry_type" name="inquiry_type" required>
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="admissions">Admissions</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="feedback">Feedback</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" placeholder="How can we help you?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width:100%;border-radius:var(--radius-sm);margin-top:1rem;">Submit Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="map" style="padding:0;">
+            <div style="width:100%;height:450px;background:var(--bg-gray);display:flex;align-items:center;justify-content:center;border-top:1px solid var(--border-color);">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26506.94!2d75.15!3d33.73!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38e1b8a0b0b0b0b%3A0x0!2sDialgam%2C%20Anantnag!5e0!3m2!1sen!2sin!4v1" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-col">
+                    <h3 style="color:white;font-size:1.5rem;margin-bottom:1rem;">CRESCENT HIGH SCHOOL</h3>
+                    <p style="opacity:0.7;font-size:0.9rem;">Nurturing young minds with Islamic values and academic excellence. Dialgam, Anantnag, Kashmir.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="notices.html">Notices</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Info</h3>
+                    <ul class="footer-links">
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p style="opacity:0.7;font-size:0.9rem;margin-bottom:1rem;">Near GMC, Dialgam, ANANTNAG,<br>Jammu & Kashmir - 192210</p>
+                    <p style="opacity:0.7;font-size:0.9rem;">+91 9906598741</p>
+                    <div style="display:flex;gap:1.5rem;margin-top:1.5rem;">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Crescent High School Dialgam Anantnag. All rights reserved.</p>
+                <p>Designed & Engineered by Vishvas M.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
